@@ -1,0 +1,70 @@
+# ========================
+# OS files
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Environment files
+# ========================
+.env
+.env.local
+.env.dev
+.env.prod
+
+# ========================
+# Build files
+# ========================
+/bin/
+/dist/
+/build/
+
+# Go build files
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test files
+*.test
+
+# Output folders
+out/
+
+# ========================
+# Dependency directories
+# ========================
+vendor/
+
+# ========================
+# IDE files
+# ========================
+.vscode/
+.idea/
+
+# ========================
+# Logs
+# ========================
+*.log
+
+# ========================
+# Temporary files
+# ========================
+tmp/
+temp/
+
+# ========================
+# Mac system files
+# ========================
+.DS_Store
+
+# ========================
+# Node (if frontend added later)
+# ========================
+node_modules/
+
+# ========================
+# Coverage files
+# ========================
+coverage.out
